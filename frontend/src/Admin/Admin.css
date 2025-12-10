@@ -1,0 +1,168 @@
+.admin{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+}
+table{
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+.admin img{
+    height: 70px;
+    width: 100px;
+    border-radius: 5px;
+
+}
+.admin thead{
+    background-color: #007bff;
+    width: 70%;
+    border-radius: 5px;
+}
+.admin th{
+    padding: 10px 60px;
+    color: white;
+}
+.admin tbody{
+    text-align: center;   
+}
+.admin select{
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+.btn{
+    display: flex;
+    justify-content: left;
+    align-items:start;
+    margin-left: -700px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.btn button{
+    padding: 7px;
+    margin: 0px 10px 10px 0px;
+    width: 130px;
+    height: 40px;
+    background-color: blue;
+    border: 2px solid blue;
+    color: white;
+    border-radius: 5px;
+}
+.btn button:hover{
+    background-color: #fff;
+    color: black;
+    cursor: pointer;
+}
+.status-count{
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    margin-top: -40px;
+}
+.status-count span{
+    color: white;
+}
+.charts{
+    display: flex;
+    gap: 100px;
+}
+.resolved{
+    height: 100px;
+    width: 270px;
+    background-color:green;
+    margin-left: 30px;
+    box-sizing: border-box;
+    padding-top: 10px;
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 5px;
+   
+}
+.resolved p{
+    font-size: 23px;
+}
+.pending{
+    height: 100px;
+    width: 270px;
+    background-color:rgb(255, 132, 0);
+    box-sizing: border-box;
+    padding-top: 10px;
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 5px;
+}
+.pending p{
+    font-size: 23px;
+}
+.process{
+    height: 100px;
+    width: 270px;
+    background-color:blue;
+    box-sizing: border-box;
+    padding-top: 10px;
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 5px;
+}
+.process p{
+    font-size: 23px;
+}
+.escalation{
+    height: 100px;
+    width: 270px;
+    background-color:red;
+    box-sizing: border-box;
+    padding-top: 10px;
+    color: #fff;
+    font-size: 18px;
+    text-align: center;
+    margin-right: 30px;
+    border-radius: 5px;
+}
+.escalation p{
+    font-size: 23px;
+}
+
+/* CSV Section */
+.csv-section {
+    width: 80%;
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: #f5f5f5;
+    padding: 15px 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.csv-section h3 {
+    margin-bottom: 10px;
+    color: #007bff;
+}
+
+.csv-btn {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.csv-btn:hover {
+    background-color: #0056b3;
+    color: #fff;
+}

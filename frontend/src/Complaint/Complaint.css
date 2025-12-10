@@ -1,0 +1,54 @@
+.complaint {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px; 
+}
+
+.complaint form {
+  width: 400px;
+  border: 2px solid rgba(0, 0, 0, 0.301);
+  padding: 15px;
+  border-radius: 10px;
+   box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.complaint h3 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.complaint input,
+.complaint textarea,
+.complaint select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.complaint textarea {
+  resize: none;
+}
+
+.btn1, .btn2 {
+  padding: 8px 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  width: 45%;
+}
+
+.btn1 {
+  background: #0a6fd2;
+  color: white;
+  margin-right: 10px;
+  margin-left: 15px;
+}
+
+.btn2 {
+  background: #555;
+  color: white;
+}

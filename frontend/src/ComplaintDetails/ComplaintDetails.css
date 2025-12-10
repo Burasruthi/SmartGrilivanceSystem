@@ -1,0 +1,140 @@
+/* --- Complaint Info Section --- */
+.info {  
+  width: 90%;
+  max-width: 1000px;
+  background: #f8faff;
+  border-radius: 10px;
+  margin: 40px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px 30px;
+}
+
+.info h1 {
+  font-size: 24px;
+  color: #1e40af;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.complaint-details {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px; 
+  padding: 10px 0;
+}
+
+.aboutComplaint {
+  flex: 1;
+  min-width: 280px;
+  margin-top: 10px;
+}
+
+.aboutComplaint h2 {
+  font-size: 22px;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.aboutComplaint span {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.aboutComplaint i {
+  font-size: 15px;
+  color: #666;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.aboutComplaint h4 {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #d9534f;
+  font-weight: 600;
+}
+
+/* Complaint Image Styling */
+.complaint-details img {
+  height: 220px;
+  width: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.complaint-details img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Assignment Section --- */
+.assign {
+  width: 90%;
+  max-width: 1000px;
+  background: #eef2ff;
+  border-radius: 10px;
+  margin: 30px auto 60px;
+  padding: 25px 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.assign h1 {
+  text-align: center;
+  color: #1e3a8a;
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.assign form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.assign select {
+  padding: 10px 15px;
+  width: 280px;
+  border-radius: 8px;
+  border: 1px solid #94a3b8;
+  font-size: 16px;
+  background-color: white;
+  color: #333;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.assign select:hover,
+.assign select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+.assign input[type="submit"] {
+  padding: 10px 25px;
+  border-radius: 8px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.assign input[type="submit"]:hover {
+  background-color: #1e40af;
+  transform: scale(1.05);
+}
+
